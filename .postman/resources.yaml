@@ -1,0 +1,15 @@
+# Use this workspace to collaborate
+workspace:
+  id: 9a47ca81-22f7-4973-8c8a-82baca19080d
+
+localResources:
+  specs:
+    - ../AuthTemp-master/obj/Debug/net10.0/EndpointInfo/AuthTemp.json
+    - ../ProductApi-master/obj/Debug/net10.0/EndpointInfo/ProductApi.json
+    - ../ProductApi_PRACTIK/obj/Debug/net10.0/EndpointInfo/ProductApi.json
+    - ../CRUD/CRUD/obj/Debug/net10.0/EndpointInfo/CRUD.json
+    - ../FileAvatar/FileAvatar/obj/Debug/net10.0/EndpointInfo/FileAvatar.json
+    - ../SvaggerOpenIP/SvaggerOpenIP/obj/Debug/net10.0/EndpointInfo/SvaggerOpenIP.json
+    - ../UserManagerShop_practic/UserManagerShop_practic/obj/Debug/net10.0/EndpointInfo/UserManagerShop_practic.json
+    - ../UserManager_0811/UserManager/obj/Debug/net10.0/EndpointInfo/UserManager.json
+    - ../Homvork_asp/firstApi/firstApi/obj/Debug/net10.0/EndpointInfo/firstApi.json

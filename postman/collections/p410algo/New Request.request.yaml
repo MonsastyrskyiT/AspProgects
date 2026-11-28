@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{damen}}//api/Auth/register"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"fullName\": \"boba\",\r
+
+    \  \"email\": \"boba@gmail.com\",\r
+
+    \  \"password\": \"12asasdDADa\",\r
+
+    \  \"role\": \"programer\"\r
+
+    }"
+order: 1000
